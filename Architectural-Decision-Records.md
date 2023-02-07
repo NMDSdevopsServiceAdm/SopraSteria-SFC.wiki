@@ -14,6 +14,10 @@ What is the status, such as proposed, accepted, rejected, deprecated, superseded
 
 What is the issue that we're seeing that is motivating this decision or change?
 
+## Options
+
+What are the different options that can be used to solve the problem?
+
 ## Decision
 
 What is the change that we're proposing and/or doing?
