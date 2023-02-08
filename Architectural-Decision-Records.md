@@ -53,9 +53,11 @@ It is worth noting that there are significant visual changes between the 2 desig
 
 ## Options
 
-1. Showing different design when live
+**Showing different design when live**
+
 1. Render different content for the same url
-1. In the route render a different component depending on the account
+
+   1. In the route render a different component depending on the account
 
    - would need to get whether the account is a stand alone or not in the routes.
    - routes is an object, so would have to look at how we get the value
@@ -70,7 +72,7 @@ It is worth noting that there are significant visual changes between the 2 desig
    - have a guard on the dashboard route that would redirect to /new/dashboard if the account was stand alone
    - not a great solution for when the feature is live
 
-1. Doing the development work
+**Doing the development work**
 
 ## Decision
 
