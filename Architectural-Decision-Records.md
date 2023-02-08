@@ -55,22 +55,22 @@ It is worth noting that there are significant visual changes between the 2 desig
 
 **Showing different design when live**
 
-1. Render different content for the same url
+_Option1: Render different content for the same url_
 
-   1. In the route render a different component depending on the account
+1.  In the route render a different component depending on the account
 
-   - would need to get whether the account is a stand alone or not in the routes.
-   - routes is an object, so would have to look at how we get the value
-   - could try and use a guard
+- would need to get whether the account is a stand alone or not in the routes.
+- routes is an object, so would have to look at how we get the value
+- could try and use a guard
 
-   2. Have an outer dashboard component that will render the correct dashboard component
+2.  Have an outer dashboard component that will render the correct dashboard component
 
-   - component would just check if the account was stand alone or not and then render the correct dashboard
+- component would just check if the account was stand alone or not and then render the correct dashboard
 
-2. Have a different url for the new work (e.g. /new/dashboard for stand alone accounts)
+_Option2: Have a different url for the new work (e.g. /new/dashboard for stand alone accounts)_
 
-   - have a guard on the dashboard route that would redirect to /new/dashboard if the account was stand alone
-   - not a great solution for when the feature is live
+- have a guard on the dashboard route that would redirect to /new/dashboard if the account was stand alone
+- not a great solution for when the feature is live
 
 **Doing the development work**
 
