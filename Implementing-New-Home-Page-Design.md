@@ -1,37 +1,8 @@
-An Architectural Decision (AD) is a software design choice that addresses a functional or non-functional requirement that is architecturally significant. An Architecturally Significant Requirement (ASR) is a requirement that has a measurable effect on a software system’s architecture and quality. An Architectural Decision Record (ADR) captures a single AD, such as often done when writing personal notes or meeting minutes; the collection of ADRs created and maintained in a project constitute its decision log. All these are within the topic of Architectural Knowledge Management (AKM). -- <cite>[adr.github.io][1]<cite>
+details>
 
-<details>
-  <summary>Template</summary>
-  
-  # Title
-  Date:
-
-## Status
-
-What is the status, such as proposed, accepted, rejected, deprecated, superseded, etc.?
-
-## Context
-
-What is the issue that we're seeing that is motivating this decision or change?
-
-## Options
-
-What are the different options that can be used to solve the problem?
-
-## Decision
-
-What is the change that we're proposing and/or doing?
-
-## Consequences
-
-What becomes easier or more difficult to do because of this change?
-
-</details>
-
-<details>
   <summary>Implementing new home page designs for stand alone accounts</summary>
   
-  # Title
+  # Implementing new home page designs for stand alone accounts
   Date: 08/02/2022
 
 ## Status
@@ -64,6 +35,7 @@ _Option 1: Render different content for the same url_
     - could try and use a guard
 
 2.  Have an outer dashboard component that will render the correct dashboard component
+
     - component would just check if the account was stand alone or not and then render the correct dashboard
 
 _Option 2: Have a different url for the new work (e.g. /new/dashboard for stand alone accounts)_
