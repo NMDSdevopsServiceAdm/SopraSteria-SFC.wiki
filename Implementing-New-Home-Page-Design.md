@@ -1,9 +1,8 @@
-details>
+<summary>Implementing new home page designs for stand alone accounts</summary>
 
-  <summary>Implementing new home page designs for stand alone accounts</summary>
-  
-  # Implementing new home page designs for stand alone accounts
-  Date: 08/02/2022
+# Implementing new home page designs for stand alone accounts
+
+Date: 08/02/2022
 
 ## Status
 
@@ -52,7 +51,5 @@ What is the change that we're proposing and/or doing?
 ## Consequences
 
 What becomes easier or more difficult to do because of this change?
-
-</details>
 
 [1]: https://adr.github.io/

@@ -1,8 +1,8 @@
-<details>
-  <summary>Template</summary>
-  
-  # Title
-  Date:
+<summary>Template</summary>
+
+# Title
+
+Date:
 
 ## Status
 
@@ -23,5 +23,3 @@ What is the change that we're proposing and/or doing?
 ## Consequences
 
 What becomes easier or more difficult to do because of this change?
-
-</details>

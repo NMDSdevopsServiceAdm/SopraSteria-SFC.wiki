@@ -1,6 +1,6 @@
 # Home Page
 
-### [Home](Home)
+[Home](Home)
 
 # Architectural Decision Records
 
