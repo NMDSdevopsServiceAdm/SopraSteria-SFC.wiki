@@ -1,5 +1,3 @@
-<summary>Implementing new home page designs for stand alone accounts</summary>
-
 # Implementing new home page designs for stand alone accounts
 
 Date: 08/02/2022

@@ -1,5 +1,3 @@
-<summary>Template</summary>
-
 # Title
 
 Date:
