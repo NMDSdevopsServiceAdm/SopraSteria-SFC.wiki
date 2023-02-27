@@ -69,7 +69,7 @@ _Option2: Use feature flags_
 
 ## Consequences
 
-- Once feature is complete feature lag will need to be removed
+- Once feature is complete feature flag will need to be removed
 - Ultimately parent and sub accounts will use this new design, but a few things need to be thought about before that work is done. The potential requirements for adding this functionality have not been considered, as there is too much unknown. Therefore, while this might be the best way for doing the current piece of work ahead of us, we may find issues when implementing for parents and subs.
 
 [1]: https://adr.github.io/
