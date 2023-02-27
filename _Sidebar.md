@@ -6,6 +6,6 @@
 
 [Introduction](Architectural-Decision-Records)
 
-[Template](Template)
+[Template](ADR-Template)
 
 [New Home Page Design](Implementing-New-Home-Page-Design)
