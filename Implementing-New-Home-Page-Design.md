@@ -42,9 +42,29 @@ _Option 2: Have a different url for the new work (e.g. /new/dashboard for stand 
 
 **Doing the development work**
 
+_Option 1: Put development work behind a new url_
+
+- Much like the option for showing different designs when live, put the development work behind a different url to the current live service
+- Drawbacks would include a lot of clean up work at the end to put the new designs behind existing urls which would be open to error
+- It also doesn't fully represent how it would work when live
+
+_Option2: Use feature flags_
+
+- Have a feature flag that doesn't allow the development work to be shown when the feature flag is on
+- This is the much better solution, but currently the feature flag for pre prod also affects live
+- Need to look into changing this so that staging and pre prod have the same feature flag, but production has a different feature flag
+
 ## Decision
 
-What is the change that we're proposing and/or doing?
+**Showing different design when live**
+
+- Render an outer component that will decide whether to render the new or old design
+- Getting information into routing/guard was proving difficult
+- Having an outer component is a clean and easy solution to implement
+
+**Doing the development work**
+
+- Use feature flags
 
 ## Consequences
 
